@@ -1,0 +1,35 @@
+:root{--bg:#0A0C11;--panel:#11141B;--borde:#242A36;--texto:#E8EAF0;--suave:#A0A8B8;--tenue:#6B7385;--acento:#8C7BFF;--verde:#3DDC97}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--texto);font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;font-size:16px;line-height:1.6}
+a{color:var(--acento);text-underline-offset:3px}
+a:focus-visible{outline:2px solid #B3A8FF;outline-offset:2px;border-radius:4px}
+.envoltura{max-width:880px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--borde)}
+header .envoltura{display:flex;align-items:center;gap:12px;height:64px}
+.marca{display:flex;align-items:center;gap:10px;color:var(--texto);text-decoration:none;font-weight:700;font-size:18px}
+.logo{width:34px;height:34px;border-radius:9px;background:var(--acento);display:flex;align-items:center;justify-content:center;flex:none}
+nav{margin-left:auto;display:flex;gap:18px;font-size:14px}
+nav a{color:var(--suave);text-decoration:none}
+nav a:hover,nav a[aria-current]{color:var(--texto)}
+main{padding:48px 0 64px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.15;margin:0 0 14px}
+h2{font-size:20px;line-height:1.3;margin:36px 0 10px}
+h3{font-size:16px;margin:22px 0 6px}
+p,li{color:var(--suave)}
+strong{color:var(--texto);font-weight:600}
+.intro{font-size:18px;max-width:640px}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:30px 0}
+.tarjeta{background:var(--panel);border:1px solid var(--borde);border-radius:14px;padding:18px}
+.tarjeta h3{margin:0 0 6px}
+.tarjeta p{margin:0;font-size:14px}
+.boton{display:inline-flex;align-items:center;height:44px;padding:0 18px;border-radius:12px;background:var(--acento);color:#0A0C11;font-weight:600;text-decoration:none;font-size:15px}
+.boton.sec{background:transparent;color:var(--texto);border:1px solid #2C3342}
+.botones{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.nota{background:var(--panel);border:1px solid var(--borde);border-left:3px solid var(--verde);border-radius:10px;padding:14px 16px;margin:20px 0}
+.nota p{margin:0}
+.fecha{color:var(--tenue);font-size:14px}
+ul{padding-left:22px}
+li{margin:4px 0}
+footer{border-top:1px solid var(--borde);padding:24px 0;font-size:14px;color:var(--tenue)}
+footer a{color:var(--suave)}
